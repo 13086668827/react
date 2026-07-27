@@ -1,0 +1,257 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "name": "管理员",
+      "role": "admin",
+      "email": "admin@example.com"
+    },
+    {
+      "id": 2,
+      "username": "user1",
+      "password": "user123",
+      "name": "张三",
+      "role": "user",
+      "email": "user1@example.com"
+    },
+    {
+      "id": 3,
+      "username": "user2",
+      "password": "user123",
+      "name": "李四",
+      "role": "user",
+      "email": "user2@example.com"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "热门推荐",
+      "icon": "Flame"
+    },
+    {
+      "id": 2,
+      "name": "中式菜肴",
+      "icon": "Utensils"
+    },
+    {
+      "id": 3,
+      "name": "西式料理",
+      "icon": "UtensilsCrossed"
+    },
+    {
+      "id": 4,
+      "name": "甜品饮品",
+      "icon": "Coffee"
+    },
+    {
+      "id": 5,
+      "name": "主食面点",
+      "icon": "Bread"
+    }
+  ],
+  "dishes": [
+    {
+      "id": 1,
+      "name": "宫保鸡丁",
+      "description": "经典川菜，鸡肉鲜嫩，花生酥脆",
+      "price": 38,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=kung%20pao%20chicken%20chinese%20dish%20with%20peanuts%20and%20vegetables%20on%20white%20plate&image_size=square",
+      "categoryId": 2,
+      "stock": 100,
+      "sales": 234,
+      "isRecommended": true
+    },
+    {
+      "id": 2,
+      "name": "麻婆豆腐",
+      "description": "麻辣鲜香，豆腐嫩滑",
+      "price": 28,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=mapo%20tofu%20chinese%20spicy%20dish%20with%20minced%20pork%20on%20white%20plate&image_size=square",
+      "categoryId": 2,
+      "stock": 80,
+      "sales": 189,
+      "isRecommended": true
+    },
+    {
+      "id": 3,
+      "name": "红烧肉",
+      "description": "肥而不腻，入口即化",
+      "price": 58,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=braised%20pork%20belly%20chinese%20style%20hong%20shao%20rou%20on%20white%20plate&image_size=square",
+      "categoryId": 2,
+      "stock": 50,
+      "sales": 156,
+      "isRecommended": true
+    },
+    {
+      "id": 4,
+      "name": "意大利面",
+      "description": "经典肉酱意面，香浓可口",
+      "price": 42,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=spaghetti%20bolognese%20italian%20pasta%20with%20meat%20sauce%20on%20white%20plate&image_size=square",
+      "categoryId": 3,
+      "stock": 60,
+      "sales": 98,
+      "isRecommended": false
+    },
+    {
+      "id": 5,
+      "name": "牛排",
+      "description": "澳洲进口牛肉，七分熟",
+      "price": 128,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=grilled%20beef%20steak%20with%20vegetables%20and%20sauce%20on%20white%20plate&image_size=square",
+      "categoryId": 3,
+      "stock": 30,
+      "sales": 67,
+      "isRecommended": true
+    },
+    {
+      "id": 6,
+      "name": "披萨",
+      "description": "芝士浓郁，配料丰富",
+      "price": 68,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=cheese%20pizza%20with%20pepperoni%20and%20vegetables%20on%20wooden%20board&image_size=square",
+      "categoryId": 3,
+      "stock": 40,
+      "sales": 89,
+      "isRecommended": false
+    },
+    {
+      "id": 7,
+      "name": "提拉米苏",
+      "description": "意大利经典甜品",
+      "price": 32,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=tiramisu%20dessert%20with%20coffee%20and%20cocoa%20powder%20on%20white%20plate&image_size=square",
+      "categoryId": 4,
+      "stock": 50,
+      "sales": 145,
+      "isRecommended": true
+    },
+    {
+      "id": 8,
+      "name": "抹茶蛋糕",
+      "description": "日式抹茶风味",
+      "price": 28,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=matcha%20green%20tea%20cake%20slice%20with%20cream%20on%20white%20plate&image_size=square",
+      "categoryId": 4,
+      "stock": 45,
+      "sales": 78,
+      "isRecommended": false
+    },
+    {
+      "id": 9,
+      "name": "珍珠奶茶",
+      "description": "台湾风味，Q弹珍珠",
+      "price": 18,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=bubble%20tea%20with%20pearls%20in%20plastic%20cup&image_size=square",
+      "categoryId": 4,
+      "stock": 200,
+      "sales": 567,
+      "isRecommended": true
+    },
+    {
+      "id": 10,
+      "name": "小笼包",
+      "description": "上海特色，皮薄馅大",
+      "price": 35,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=shanghai%20xiaolongbao%20steamed%20dumplings%20in%20bamboo%20steamer&image_size=square",
+      "categoryId": 5,
+      "stock": 60,
+      "sales": 234,
+      "isRecommended": true
+    },
+    {
+      "id": 11,
+      "name": "炒饭",
+      "description": "粒粒分明，蛋香浓郁",
+      "price": 25,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=chinese%20fried%20rice%20with%20egg%20and%20vegetables%20on%20white%20plate&image_size=square",
+      "categoryId": 5,
+      "stock": 100,
+      "sales": 345,
+      "isRecommended": false
+    },
+    {
+      "id": 12,
+      "name": "牛肉面",
+      "description": "汤鲜味美，牛肉软烂",
+      "price": 42,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=beef%20noodle%20soup%20chinese%20style%20with%20vegetables%20in%20bowl&image_size=square",
+      "categoryId": 5,
+      "stock": 70,
+      "sales": 198,
+      "isRecommended": false
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 2,
+      "userName": "张三",
+      "items": [
+        { "dishId": 1, "dishName": "宫保鸡丁", "quantity": 2, "price": 38 },
+        { "dishId": 9, "dishName": "珍珠奶茶", "quantity": 2, "price": 18 }
+      ],
+      "totalAmount": 112,
+      "status": "completed",
+      "createTime": "2024-01-15 12:30:00",
+      "completeTime": "2024-01-15 13:00:00"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "userName": "李四",
+      "items": [
+        { "dishId": 5, "dishName": "牛排", "quantity": 1, "price": 128 },
+        { "dishId": 7, "dishName": "提拉米苏", "quantity": 1, "price": 32 }
+      ],
+      "totalAmount": 160,
+      "status": "processing",
+      "createTime": "2024-01-15 14:20:00",
+      "completeTime": null
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "userName": "张三",
+      "items": [
+        { "dishId": 10, "dishName": "小笼包", "quantity": 2, "price": 35 },
+        { "dishId": 11, "dishName": "炒饭", "quantity": 1, "price": 25 }
+      ],
+      "totalAmount": 95,
+      "status": "pending",
+      "createTime": "2024-01-15 15:45:00",
+      "completeTime": null
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "userName": "李四",
+      "items": [
+        { "dishId": 3, "dishName": "红烧肉", "quantity": 1, "price": 58 },
+        { "dishId": 2, "dishName": "麻婆豆腐", "quantity": 1, "price": 28 },
+        { "dishId": 11, "dishName": "炒饭", "quantity": 1, "price": 25 }
+      ],
+      "totalAmount": 111,
+      "status": "completed",
+      "createTime": "2024-01-14 18:30:00",
+      "completeTime": "2024-01-14 19:00:00"
+    },
+    {
+      "id": 5,
+      "userId": 2,
+      "userName": "张三",
+      "items": [
+        { "dishId": 6, "dishName": "披萨", "quantity": 1, "price": 68 },
+        { "dishId": 9, "dishName": "珍珠奶茶", "quantity": 1, "price": 18 }
+      ],
+      "totalAmount": 86,
+      "status": "cancelled",
+      "createTime": "2024-01-14 20:15:00",
+      "completeTime": null
+    }
+  ]
+}
